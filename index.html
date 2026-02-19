@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown Editor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-left">
+            <h1>📝 Markdown Editor</h1>
+        </div>
+        <div class="header-right">
+            <button class="btn-icon" id="themeToggle" title="Toggle theme">🌙</button>
+            <button class="btn-icon" id="fullscreenBtn" title="Fullscreen">⛶</button>
+            <button class="btn-icon" id="downloadMd" title="Download .md">💾</button>
+            <button class="btn-icon" id="downloadHtml" title="Export HTML">📄</button>
+        </div>
+    </header>
+
+    <!-- Toolbar -->
+    <div class="toolbar">
+        <button class="tool-btn" data-action="bold" title="Bold (Ctrl+B)"><strong>B</strong></button>
+        <button class="tool-btn" data-action="italic" title="Italic (Ctrl+I)"><em>I</em></button>
+        <button class="tool-btn" data-action="heading" title="Heading">H1</button>
+        <button class="tool-btn" data-action="code" title="Code">&lt;/&gt;</button>
+        <button class="tool-btn" data-action="quote" title="Quote">❝❞</button>
+        <button class="tool-btn" data-action="link" title="Link">🔗</button>
+        <button class="tool-btn" data-action="image" title="Image">🖼️</button>
+        <button class="tool-btn" data-action="list" title="List">• List</button>
+        <button class="tool-btn" data-action="clear" title="Clear">🗑️</button>
+        <div class="stats">
+            <span id="charCount">0</span> chars | <span id="wordCount">0</span> words
+        </div>
+    </div>
+
+    <!-- Editor Container -->
+    <div class="editor-container">
+        <div class="editor-panel">
+            <div class="panel-header">Markdown</div>
+            <textarea id="markdown" placeholder="# Start writing your markdown here...
+
+## Features
+- **Bold** text
+- *Italic* text
+- ~~Strikethrough~~
+- `inline code`
+- [Links](https://example.com)
+- ![Images](url)
+
+```javascript
+// Code blocks
+console.log('Hello World');
+```
+
+> Blockquotes
+
+1. Ordered lists
+2. Item two
+
+- Unordered lists
+- Item two"></textarea>
+        </div>
+
+        <div class="preview-panel">
+            <div class="panel-header">Preview</div>
+            <div id="preview" class="preview-content"></div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
